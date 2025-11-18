@@ -1,0 +1,30 @@
+plugins {
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.0.14'
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(11)
+    }
+    // Configure source/target compatibility to Java 11
+    sourceCompatibility = JavaVersion.toVersion(11)
+    targetCompatibility = JavaVersion.toVersion(11)
+}
+
+// Detect platform to use the correct JavaFX classifier
+def osName = System.getProperty('os.name').toLowerCase()
+def platform = osName.contains('win') ? 'win' : osName.contains('mac') ? 'mac' : 'linux'
+
+application {
+    mainClass = 'com.example.mathgame.Main'
+}
+
+javafx {
+    version = "17.0.1"
+    modules = [ 'javafx.controls', 'javafx.fxml', 'javafx.media' ]
+}

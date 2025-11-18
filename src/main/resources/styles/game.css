@@ -1,0 +1,22 @@
+.root {
+    -fx-font-family: "Arial";
+    -fx-background-color: #1e1e1e;
+}
+
+.hud-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.button-option {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: white;
+    -fx-padding: 10 20;
+    -fx-background-radius: 10;
+    -fx-font-size: 16px;
+}
+
+.button-option:hover {
+    -fx-background-color: #444444;
+}
